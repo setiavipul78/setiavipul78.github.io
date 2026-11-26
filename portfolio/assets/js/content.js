@@ -25,8 +25,6 @@ window.PORTFOLIO = {
   // How people reach you (hero buttons and the footer).
   contact: {
     email: 'setiavipul78@gmail.com',
-    phone: '+91 99718 62378',
-    phoneLink: 'tel:+919971862378',
     linkedin: 'https://www.linkedin.com/in/vipulsetia78'
   },
 
